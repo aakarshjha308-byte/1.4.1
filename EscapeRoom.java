@@ -58,7 +58,6 @@ public class EscapeRoom
       px = 0;
       py = 0;
 
-      // --- YOUR HALF: Basic movement, trap check on landing, and help ---
       if (input.equals("right") || input.equals("r"))
       {
         px = m;
@@ -101,9 +100,6 @@ public class EscapeRoom
             + "jump (jr), jumpleft (jl), jumpup (ju), jumpdown (jd), "
             + "pickup (p), replay, quit (q), help (?)");
       }
-
-      // --- PARTNER'S HALF: jump / jr / jumpleft / jl / jumpup / ju / jumpdown / jd,
-      //     pickup / p, replay, quit / q ---
 
             // Jump right
       else if (input.equals("jump") || input.equals("jr"))
@@ -156,9 +152,6 @@ public class EscapeRoom
       {
         play = false;
       }
-
-      /* uncomment when user quits */
-      // play = false;
     }
 
     score += game.endGame();
