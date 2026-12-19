@@ -160,4 +160,3 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
-```
