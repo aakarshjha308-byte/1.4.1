@@ -105,6 +105,58 @@ public class EscapeRoom
       // --- PARTNER'S HALF: jump / jr / jumpleft / jl / jumpup / ju / jumpdown / jd,
       //     pickup / p, replay, quit / q ---
 
+            // Jump right
+      else if (input.equals("jump") || input.equals("jr"))
+      {
+        px = 2 * m;
+        score += game.movePlayer(px, py);
+      }
+
+      // Jump left
+      else if (input.equals("jumpleft") || input.equals("jl"))
+      {
+        px = -2 * m;
+        score += game.movePlayer(px, py);
+      }
+
+      // Jump up
+      else if (input.equals("jumpup") || input.equals("ju"))
+      {
+        py = -2 * m;
+        score += game.movePlayer(px, py);
+      }
+
+      // Jump down
+      else if (input.equals("jumpdown") || input.equals("jd"))
+      {
+        py = 2 * m;
+        score += game.movePlayer(px, py);
+      }
+
+      // Pick up prize
+      else if (input.equals("pickup") || input.equals("p"))
+      {
+        score += game.pickupPrize();
+      }
+
+      // Replay game
+      else if (input.equals("replay"))
+      {
+        int steps = game.getSteps();
+        score += game.replay();
+
+        System.out.println("score=" + score);
+        System.out.println("steps=" + steps);
+
+        score = 0;
+      }
+
+      // Quit game
+      else if (input.equals("quit") || input.equals("q"))
+      {
+        play = false;
+      }
+
       /* uncomment when user quits */
       // play = false;
     }
